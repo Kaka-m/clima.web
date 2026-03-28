@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.caixa{
+    background: rgb(9, 9, 9);
+    opacity: 0.8;
+    border-radius: 20px;
+    padding: 20px;
+    max-width: 400px;
+    width: 90%;
+
+}
+.cidade{
+    color: whitesmoke;
+    text-align: center;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    font-size: 20px;
+    background-color: gray;
+    width: calc(100% - 80px);
+}
+.tempo-cidade{
+    color: whitesmoke;
+    font-size: 25px;
+
+}
+.buscar{
+    border: none;
+    outline: none;
+    padding: 5px;
+    border-radius: 50px;
+    background-color: gray;
+    float: right;
+    cursor: pointer;
+}.icone-buscar
+
+{
+    width: 15px;
+}
+.box-medium{
+    margin-top: 25px;
+}
+.tempo{
+    color: whitesmoke;
+    font-size: 30px;
+    margin-top: 20px;
+}
+.box-menor{
+    display: flex;
+    color: whitesmoke;
+    margin-top: 10px;
+    align-items: center;
+}
+.umidade{
+    color: whitesmoke;
+    margin-top: 10px;
+}
+.previsao{
+    margin-left: 10px;;
+}
